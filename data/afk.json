@@ -3,12 +3,13 @@
     "name": "AfK",
     "author": "Tap33",
     "creators": [],
-    "verifier": "JoinMolten",
-    "verification": "https://www.youtube.com/watch?v=Q-KKERS330w",
+    "verifier": "Phontos",
+    "verification": "https://youtu.be/6SBwNMZ_mn4",
     "hz": "60",
     "records": [
         {
-        "user": "Phontos",
+        "user": "JoinMolten",
+        "link": "https://www.youtube.com/watch?v=Q-KKERS330w",
         "hz": 60
         },
          {
