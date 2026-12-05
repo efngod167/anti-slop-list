@@ -3,9 +3,14 @@
     "name": "KYS CORRIDOR",
     "author": "NightDashGD",
     "creators": ["Romxn22, NightDashGD"],
-    "verifier": "ad3usgmd",
-    "verification": "https://youtu.be/zqIS-6xY_M4",
+    "verifier": "StSlash",
+    "verification": "https://www.youtube.com/watch?v=DR4hrPI61_Y",
 "hz": "CBF",
     "records": [
+      {
+        "user": "ad3usgmd",
+        "link": "https://youtu.be/zqIS-6xY_M4",
+        "hz": CBF
+      }
     ]
 }
