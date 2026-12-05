@@ -4,9 +4,13 @@
     "author": "Liknod2",
     "creators": [],
     "verifier": "StSlash",
-    "verification": "https://youtu.be/lo3pOhs_Urk",
-https://www.youtube.com/watch?v=xk9l_pFoDyM
+    "verification": "https://www.youtube.com/watch?v=xk9l_pFoDyM",
     "hz": "Any",
     "records": [
+        {
+        "user": "ad3usgmd",
+        "link": "https://youtu.be/lo3pOhs_Urk",
+        "hz": 240
+      }
     ]
 }
