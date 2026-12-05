@@ -7,5 +7,15 @@
     "verification": "https://youtu.be/HVAN0C3SOGs",
     "hz": "60",
     "records": [
+        {
+            "user": "maxf",
+            "link": "https://www.youtube.com/watch?v=W6N43UH_rlA",
+            "hz": 60
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://www.youtube.com/watch?v=W6N43UH_rlA",
+            "hz": 60
+        }
     ]
 }
