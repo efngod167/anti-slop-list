@@ -137,7 +137,7 @@ export default {
                         Reverifications of capped levels are allowed, but will be re-estimated to be in their correct spot unless it heavily affectes the difficulty of the level. A popular example of this is <b>GARBANZO</b> by Needless.
                     </p>
                     <p>
-                        Emergency Completions/Verifications are allowed. Before any confusion, an emergency completion/verification is basically if you beat a list level in accuracy, but can't beat it without using accuracy anymore. This is allowed under cases such as <b>cherimoya but only t</b> as it was verified using NoClip Accuracy, but can be reverified under the verifier's decision. This will also include a red circle (🔴) added to the placement name and on a player's completion within its JSON entry.
+                        Emergency Completions/Verifications are allowed. Before any confusion, an emergency completion/verification is basically if you beat a list level in accuracy, but can't beat it without using accuracy anymore. This is allowed under cases such as <b>cherimoya but only t</b> as it was verified using NoClip Accuracy, but can be reverified under the verifier's decision. This will also include a red circle (🔴) marked next to the name of each level placement and each player's completion entry within their JSON entry.
                     </p>
                     <h3>Banned Methods</h3>
                     <p>
