@@ -3,13 +3,12 @@
     "name": "why the long ddhmdpc",
     "author": "ElEeek",
     "creators": [],
-    "verifier": "ElEeek",
+    "verifier": "Alpa",
     "verification": "https://www.youtube.com/watch?v=MJ--3OKJJIg",
     "hz": "60",
     "records": [
       {
-        "user": "Alpa",
-        "link": "https://www.youtube.com/watch?v=MJ--3OKJJIg",
+        "user": "ElEeek",
         "hz": 60
       },
       {
