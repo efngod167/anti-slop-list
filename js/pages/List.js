@@ -96,9 +96,9 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <p>
-                        The Spam Challenge List (SCL), also referred to as the "Spam Challenges List" (SCsL) in our own alternative & anti-slop listing, is a list of ranking Geometry Dash Spam Challenges from easiest to hardest.
-                    </p>
+                    <h4>
+                        The Spam Challenge List (SCL), also referred to as the "Spam Challenges List" (SCsL) in our own alternative version of The Spam Challenge List for personal reasons and controversy.
+                    </h4>
                     <p>
                         Spam Challenges List is a fan-made, independently operated project and is not affiliated with or endorsed by RobTopGames AB®.
                     </p>
