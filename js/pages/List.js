@@ -74,21 +74,6 @@ export default {
                         </tr>
                     </table>
                 </div>
-                <div class="level-container">
-			<a v-if="level" @click="selected = null">
-            	<img src="../assets/back.svg" style="filter: brightness(0.5); height: 1.5rem;">
-            </a>
-                <div class="level" v-if="level">
-					<div style="display: flex; flex-direction: column; gap: 8px; width: 100%; justify-self: center;">
-                        <div style="margin-right: auto;" class="button-holder">
-						    <div style="display: flex; gap: 1rem; align-items: center;">
-							    <h2 v-if="level.name" style="font-style: italic; font-weight: 300; border-right: 1px solid #808080; padding-right: 1rem;">#{{ this.list.findIndex(a => a[0].name === level.name) + 1 }}</h2>
-                        	    <h1>{{ level.name }}</h1>
-                            </div>
-                        </div>
-                        <!-- <h1 style="border-bottom: 1px solid #808080;"></h1> -->
-				        <p class="desc" v-if="level.description" v-html="level.description" style="padding-top: 8px;"></p>
-					</div>
                 <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
                     <p>(ノಠ益ಠ)ノ彡┻━┻</p>
                 </div>
