@@ -96,7 +96,7 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>!! Must Read !!</h3>
+                    <h5>Must Read</h5>
                     <p>
                         The Spam Challenge List (SCL), also referred to as the "Spam Challenges List" (SCsL) in our own alternative version of The Spam Challenge List for personal reasons and controversy.
                     </p>
