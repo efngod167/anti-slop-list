@@ -97,9 +97,9 @@ export default {
                         </ol>
                     </template>
                     <h3>!! Must Read !!</h3>
-                    <b>
+                    <p>
                         The Spam Challenge List (SCL), also referred to as the "Spam Challenges List" (SCsL) in our own alternative version of The Spam Challenge List for personal reasons and controversy.
-                    </b>
+                    </p>
                     <h3>List Rules</h3>
                     <p>
                         The difficulty must be almost all in the spam of the level. You are allowed to put a triple spike or a timing at the end or beginning, unless if it's a chokepoint.
